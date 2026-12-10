@@ -1,748 +1,300 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Clayne Okallo - Tech Lead & Cloud Architect Portfolio"
-    />
-    <title>Clayne Okallo</title>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Clayne Okallo | Engineering Lead, Cloud & AI Architect | Nairobi</title>
+<meta name="description" content="Clayne Okallo: engineering lead and cloud, AI and platform architect with 12+ years building and leading teams on health-tech, IoT and cloud-native systems. Open to senior roles." />
+<link rel="canonical" href="https://okallo.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Clayne Okallo | Engineering Lead, Cloud & AI Architect" />
+<meta property="og:description" content="12+ years leading teams and architecting cloud, AI and health-tech platforms. Open to senior roles." />
+<meta property="og:url" content="https://okallo.github.io/" />
+<meta property="og:image" content="https://okallo.github.io/claynepp.png" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Clayne Okallo","jobTitle":"Engineering Lead & Cloud Architect","url":"https://okallo.github.io/","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},"sameAs":["https://linkedin.com/in/clayne-okallo-09234a96","https://github.com/okallo"],"alumniOf":"Kenyatta University","knowsAbout":["Cloud architecture","Kubernetes","DevOps","Applied AI","Health information systems","IoT"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+<link rel="stylesheet" href="styles.min.css" />
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+<link rel="manifest" href="site.webmanifest" />
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark-clayne fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#" aria-label="Home">Clayne Okallo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#roles">Roles</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-    <!-- Preload critical resources -->
-    <link
-      rel="preload"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      as="style"
-    />
-    <link
-      rel="preload"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-      as="style"
-    />
+<header class="hero-section d-flex align-items-center">
+  <div class="container text-center">
+    <h1 class="display-3 fw-bold mb-3 text-gradient">Clayne Okallo</h1>
+    <p class="lead fs-3 text-light mb-3">Engineering lead and architect for cloud, AI and health-tech platforms</p>
+    <p class="text-light opacity-75 mx-auto hero-sub mb-4">12+ years leading engineers and shipping production systems, from hospital and insurance platforms to AI, IoT and cloud-native infrastructure. Based in Nairobi, open to remote roles.</p>
+    <div class="d-flex justify-content-center gap-2 flex-wrap mb-5">
+      <span class="badge bg-stack">Head of Engineering</span>
+      <span class="badge bg-stack">Staff / Principal Engineer</span>
+      <span class="badge bg-stack">Cloud & Solutions Architect</span>
+      <span class="badge bg-stack">Platform / DevOps Lead</span>
+      <span class="badge bg-stack">Applied AI Lead</span>
+    </div>
+    <div class="d-flex gap-3 justify-content-center flex-wrap">
+      <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 rounded-pill hover-lift">Discuss a role</a>
+      <a href="https://linkedin.com/in/clayne-okallo-09234a96" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill hover-lift" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin me-2" aria-hidden="true"></i>LinkedIn</a>
+    </div>
+  </div>
+</header>
 
-    <!-- CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="styles.min.css" />
-    <link rel="icon" href="favicon.ico" type="image/x-icon" />
-
-  </head>
-  <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-clayne fixed-top">
-      <div class="container">
-        <a class="navbar-brand" href="#" aria-label="Home">Clayne Okallo</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#experience">Experience</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#skills">Skills</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#education">Education</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
+<section id="about" class="section-padding" style="color: rgb(68 93 99) !important; background: #d7ae769c">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 mb-5 mb-lg-0">
+        <img src="./claynepp.png" alt="Clayne Okallo" class="img-fluid rounded-3 shadow-lg" />
+      </div>
+      <div class="col-lg-7">
+        <div class="ps-lg-4">
+          <h2 class="display-6 fw-bold mb-4">I lead teams and design systems that hold up in production.</h2>
+          <div class="achievement-grid mb-4">
+            <div class="achievement-item border-end pe-4"><div class="display-6 fw-bold text-primary">12+</div><div>Years in software</div></div>
+            <div class="achievement-item border-end px-4"><div class="display-6 fw-bold text-primary">15+</div><div>Developers led</div></div>
+            <div class="achievement-item ps-4"><div class="display-6 fw-bold text-primary">50+</div><div>Projects delivered</div></div>
+          </div>
+          <p class="lead mb-3">I'm a Tech Lead who still designs and ships. I own architecture, delivery and people: setting technical direction, running CI/CD and cloud infrastructure, and growing engineers.</p>
+          <p class="mb-4">Most of my career has been in health-tech (hospital information systems, insurance reporting, clinical data), so I'm comfortable where reliability, data integrity and compliance matter. I also build with AI/ML, IoT and automation, and I mentor engineers through Wecncode.</p>
+          <a href="#contact" class="btn btn-primary btn-lg px-4 me-2 mb-2">Discuss a role</a>
+          <a href="https://www.linkedin.com/in/clayne-okallo-09234a96" class="btn btn-outline-light btn-lg px-4 mb-2" target="_blank" rel="noopener noreferrer" style="background:#7da0ae">View LinkedIn</a>
         </div>
       </div>
-    </nav>
+    </div>
+  </div>
+</section>
 
-    <!-- Hero Section -->
-    <header
-      class="hero-section d-flex align-items-center position-relative overflow-hidden"
-    >
-      <div class="container position-relative text-center">
-        <div class="hero-content animate__animated animate__fadeInUp">
-          <h1 class="display-3 display-md-1 fw-bold mb-3 text-gradient">
-            Clayne Okallo
-          </h1>
+<section id="roles" class="section-padding">
+  <div class="container">
+    <h2 class="mb-2 text-center">Where I can add the most value</h2>
+    <p class="text-center text-muted mb-5">Five ways I work, depending on what your team needs.</p>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title"><i class="fas fa-users-cog text-primary me-2"></i>Engineering leadership</h5>
+        <p class="small text-muted mb-2">Head of Engineering, Engineering Manager, Tech Lead</p>
+        <p class="small mb-0">Led teams of 15+ developers across distributed and international groups, with a 95% sprint completion rate. Own the full product lifecycle and mentor engineers into senior roles.</p>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title"><i class="fas fa-sitemap text-primary me-2"></i>Architecture</h5>
+        <p class="small text-muted mb-2">Principal Engineer, Solutions / Cloud Architect</p>
+        <p class="small mb-0">Microservices, event-driven and serverless designs on AWS and GCP, including serverless workloads serving 1M+ requests and multi-cloud environments managed as code.</p>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title"><i class="fas fa-cubes text-primary me-2"></i>Platform and DevOps</h5>
+        <p class="small text-muted mb-2">Staff Platform Engineer, DevOps / SRE Lead</p>
+        <p class="small mb-0">Kubernetes, Helm, ArgoCD, Jenkins and Terraform. Automated 50+ daily deployments and cut deployment times by 40% with security built into the pipeline.</p>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title"><i class="fas fa-brain text-primary me-2"></i>Applied AI</h5>
+        <p class="small text-muted mb-2">AI Engineering Lead, ML Platform</p>
+        <p class="small mb-0">Production ML pipelines handling 50k+ monthly interactions, NLP chatbots for healthcare, computer vision and predictive maintenance. RPA work delivered 40% efficiency gains.</p>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title"><i class="fas fa-heartbeat text-primary me-2"></i>Health-tech systems</h5>
+        <p class="small text-muted mb-2">Domain lead, HealthTech CTO / technical co-founder</p>
+        <p class="small mb-0">Hospital management and information systems, insurance reporting on Google Cloud and data-integrity tooling, built across Medbook, Uzima Health and Healthier Kenya.</p>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title"><i class="fas fa-handshake text-primary me-2"></i>Advisory and mentoring</h5>
+        <p class="small text-muted mb-2">Fractional lead, consultant, technical mentor</p>
+        <p class="small mb-0">Short engagements to set architecture, stabilise delivery or build upskilling programmes. Currently mentoring engineers at Wecncode.</p>
+      </div></div></div>
+    </div>
+  </div>
+</section>
 
-          <div class="typewriter-container mb-4" aria-live="polite">
-            <p class="lead fs-3 fs-md-2 text-uppercase text-light opacity-75">
-              <span class="typed-text" role="status"></span>
-              <span class="cursor visually-hidden">&nbsp;</span>
-            </p>
-          </div>
+<section id="experience" class="section-padding bg-light">
+  <div class="container">
+    <h2 class="mb-5 text-center">Experience</h2>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Tech Lead</h5>
+        <h6 class="card-subtitle mb-2 text-muted">CanoalSystems <span class="badge bg-success ms-2">Current</span></h6>
+        <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Jun 2019 - Present</p>
+        <ul>
+          <li>Lead full-cycle, cross-platform software delivery for client products</li>
+          <li>Own cloud architecture and DevOps practices</li>
+          <li>Mentor developers and set technical standards</li>
+          <li class="text-primary">JavaScript, Python, AWS, Docker</li>
+        </ul>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Tech Mentor</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Wecncode </h6>
+        <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Jan 2025 - Jan 2026</p>
+        <ul>
+          <li>Provide career guidance and technical mentorship</li>
+          <li>Design customised upskilling programmes</li>
+          <li>Share industry practice with aspiring engineers</li>
+        </ul>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Senior Software Engineer</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Healthier Kenya</h6>
+        <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Sep 2020 - Dec 2022</p>
+        <ul>
+          <li>Built insurance reporting solutions on Google Cloud</li>
+          <li>Implemented data-integrity optimisation systems</li>
+          <li class="text-primary">.NET/C#, Python, SQL, Node.js</li>
+        </ul>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Senior Software Developer</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Medbook Kenya Limited</h6>
+        <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Jun 2020 - Sep 2020</p>
+        <ul>
+          <li>Built a .NET hospital management system and managed team workflows</li>
+          <li>Provided 24/7 support for released modules</li>
+          <li class="text-primary">.NET/C#, SQL Server</li>
+        </ul>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Senior Software Engineer</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Uzima Health</h6>
+        <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Jun 2018 - May 2020</p>
+        <ul>
+          <li>Built hospital information systems on the MEVN stack</li>
+          <li>Optimised technology for the medical ecosystem</li>
+          <li class="text-primary">MongoDB, Express.js, Vue.js, Node.js</li>
+        </ul>
+      </div></div></div>
+      <div class="col"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Senior Software Engineer</h5>
+        <h6 class="card-subtitle mb-2 text-muted">CanoalSystems</h6>
+        <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Aug 2016 - Mar 2019</p>
+        <ul>
+          <li>Led international developer teams across multiple projects</li>
+          <li>Owned the product development lifecycle</li>
+          <li class="text-primary">JavaScript, Python, Docker</li>
+        </ul>
+      </div></div></div>
+    </div>
+  </div>
+</section>
 
-          <div class="tech-stack mb-5">
-            <div class="d-flex justify-content-center gap-3 flex-wrap">
-              <span class="badge bg-stack">Cloud Architecture</span>
-              <span class="badge bg-stack">AI/ML Systems</span>
-              <span class="badge bg-stack">DevOps Automation</span>
-              <span class="badge bg-stack">IoT Solutions</span>
-              <span class="badge bg-stack">Software Development</span>
-            </div>
-          </div>
-
-          <div class="d-flex gap-3 justify-content-center">
-            <a
-              href="#contact"
-              class="btn btn-primary btn-lg px-5 py-3 rounded-pill hover-lift"
-              aria-label="Start a Project"
-            >
-              Start a Project
-              <i class="fas fa-arrow-right ms-2" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://linkedin.com/in/clayne-okallo-09234a96"
-              class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill hover-lift"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Connect on LinkedIn"
-            >
-              <i class="fab fa-linkedin me-2" aria-hidden="true"></i> Connect
-            </a>
-          </div>
+<section id="skills" class="section-padding" style="background: #e7cdab94">
+  <div class="container">
+    <h2 class="mb-5 text-center">Technical expertise</h2>
+    <div class="row">
+      <div class="col-md-6 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Cloud and platform</h5>
+        <div class="d-flex flex-wrap">
+          <span class="badge bg-cloud skill-badge">AWS</span><span class="badge bg-cloud skill-badge">GCP</span><span class="badge bg-cloud skill-badge">Terraform</span><span class="badge bg-cloud skill-badge">Ansible</span>
+          <span class="badge bg-devops skill-badge">Kubernetes</span><span class="badge bg-devops skill-badge">Helm</span><span class="badge bg-devops skill-badge">Docker</span><span class="badge bg-devops skill-badge">Jenkins</span><span class="badge bg-devops skill-badge">ArgoCD</span>
         </div>
-      </div>
-    </header>
-
-    <!-- About Section -->
-    <section
-      id="about"
-      class="section-padding"
-      style="color: rgb(68 93 99) !important; background: #d7ae769c"
-    >
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-5 mb-5 mb-lg-0">
-            <div class="profile-card position-relative">
-              <img
-                src="./claynepp.png"
-                alt="Clayne Okallo"
-                class="img-fluid rounded-3 shadow-lg"
-              />
-              <div
-                class="position-absolute bottom-0 start-0 end-0 p-3 bg-dark-transparent"
-                style="background: rgb(229 208 180 / 0%) !important"
-              >
-                <h3 class="mb-0">Clayne Okallo</h3>
-                <p class="text-muted mb-0">Tech Lead & Cloud Architect</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-7">
-            <div class="ps-lg-4">
-              <h2 class="display-5 fw-bold mb-4">
-                Engineering Excellence Through Innovation
-              </h2>
-              <div class="achievement-grid mb-5">
-                <div class="achievement-item border-end pe-4">
-                  <div class="display-6 fw-bold text-primary">15+</div>
-                  <div class="">Years Experience</div>
-                </div>
-                <div class="achievement-item border-end px-4">
-                  <div class="display-6 fw-bold text-primary">50+</div>
-                  <div class="">Projects Delivered</div>
-                </div>
-                <div class="achievement-item ps-4">
-                  <div class="display-6 fw-bold text-primary">10M+</div>
-                  <div class="">Users Impacted</div>
-                </div>
-              </div>
-
-              <p class="lead mb-4">
-                Seasoned technical leader specializing in architecting
-                enterprise-grade solutions across cloud platforms, IoT
-                ecosystems, and intelligent automation systems. Proven track
-                record in:
-              </p>
-
-              <div class="expertise-list row mb-5">
-                <div class="col-md-6">
-                  <ul class="list-unstyled">
-                    <li class="mb-3">
-                      <i class="fas fa-rocket text-primary me-2"></i>
-                      <strong>Cloud-Native Architecture:</strong> AWS/GCP
-                      certified solutions
-                    </li>
-                    <li class="mb-3">
-                      <i class="fas fa-robot text-primary me-2"></i>
-                      <strong>Intelligent Automation:</strong> RPA systems with
-                      40% efficiency gains
-                    </li>
-                    <li class="mb-3">
-                      <i class="fas fa-shield-alt text-primary me-2"></i>
-                      <strong>DevSecOps:</strong> CI/CD pipelines with embedded
-                      security
-                    </li>
-                  </ul>
-                </div>
-                <div class="col-md-6">
-                  <ul class="list-unstyled">
-                    <li class="mb-3">
-                      <i class="fas fa-brain text-primary me-2"></i>
-                      <strong>AI Engineering:</strong> Production-grade ML
-                      models
-                    </li>
-                    <li class="mb-3">
-                      <i class="fas fa-network-wired text-primary me-2"></i>
-                      <strong>Distributed Systems:</strong> Microservices at
-                      scale
-                    </li>
-                    <li class="mb-3">
-                      <i class="fas fa-users-cog text-primary me-2"></i>
-                      <strong>Technical Leadership:</strong> 15+ developer teams
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="action-buttons">
-                <a href="#contact" class="btn btn-primary btn-lg px-4 me-3">
-                  <i class="fas fa-paper-plane me-2"></i>Start Project
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/clayne-okallo-09234a96"
-                  class="btn btn-outline-light btn-lg px-4"
-                  target="_blank"
-                  style="background: #7da0ae"
-                >
-                  <i class="fab fa-linkedin me-2"></i>View Credentials
-                </a>
-              </div>
-            </div>
-          </div>
+        <p class="small text-muted mt-2 mb-0">Multi-cloud infrastructure as code, GitOps delivery, DevSecOps pipelines.</p>
+      </div></div></div>
+      <div class="col-md-6 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">AI and ML</h5>
+        <div class="d-flex flex-wrap">
+          <span class="badge bg-purple skill-badge">TensorFlow</span><span class="badge bg-purple skill-badge">PyTorch</span><span class="badge bg-purple skill-badge">Computer Vision</span><span class="badge bg-purple skill-badge">NLP</span><span class="badge bg-purple skill-badge">RPA</span>
         </div>
-      </div>
-    </section>
+        <p class="small text-muted mt-2 mb-0">Production pipelines, healthcare chatbots and predictive maintenance.</p>
+      </div></div></div>
+    </div>
+    <div class="row">
+      <div class="col-md-3 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Languages</h5>
+        <span class="badge bg-primary skill-badge">Python</span><span class="badge bg-primary skill-badge">JavaScript</span><span class="badge bg-primary skill-badge">C#</span><span class="badge bg-primary skill-badge">SQL</span>
+      </div></div></div>
+      <div class="col-md-3 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Frameworks</h5>
+        <span class="badge bg-success skill-badge">.NET</span><span class="badge bg-success skill-badge">Node.js</span><span class="badge bg-success skill-badge">Vue.js</span><span class="badge bg-success skill-badge">Express</span>
+      </div></div></div>
+      <div class="col-md-3 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">Architecture</h5>
+        <span class="badge bg-info skill-badge">Microservices</span><span class="badge bg-info skill-badge">Event-driven</span><span class="badge bg-info skill-badge">Serverless</span><span class="badge bg-info skill-badge">REST APIs</span>
+      </div></div></div>
+      <div class="col-md-3 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5 class="card-title">IoT and emerging</h5>
+        <span class="badge bg-warning skill-badge">Raspberry Pi</span><span class="badge bg-warning skill-badge">Arduino</span><span class="badge bg-warning skill-badge">MQTT</span><span class="badge bg-pm skill-badge">Blockchain</span>
+      </div></div></div>
+    </div>
+    <div class="card shadow"><div class="card-body">
+      <h5 class="card-title">Delivery and leadership</h5>
+      <span class="badge bg-pm skill-badge">Scrum</span><span class="badge bg-pm skill-badge">SAFe</span><span class="badge bg-pm skill-badge">Jira</span><span class="badge bg-pm skill-badge">Confluence</span>
+      <p class="small text-muted mt-2 mb-0">95% sprint completion across 50+ projects with distributed teams.</p>
+    </div></div>
+  </div>
+</section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section-padding bg-light">
-      <div class="container">
-        <h2 class="mb-5 text-center">Professional Experience</h2>
-        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-          <!-- Weencode -->
-          <div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Tech Mentor</h5>
-                <h6 class="card-subtitle mb-2 text-muted">
-                  Wecncode
-                  <span class="badge bg-success ms-2">Current</span>
-                </h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Jan 2025 - Present
-                </p>
-                <ul>
-                  <li>Provide career guidance and technical mentorship</li>
-                  <li>Develop customized upskilling programs</li>
-                  <li>Share industry insights with aspiring professionals</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+<section id="education" class="section-padding bg-light education-section">
+  <div class="container">
+    <h2 class="mb-5 text-center">Education</h2>
+    <div class="row">
+      <div class="col-md-6 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5>BSc. Computer Science</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Kenyatta University</h6>
+        <p class="text-muted">2011 - 2015</p>
+        <p>Algorithms, data structures, software development and system architecture.</p>
+      </div></div></div>
+      <div class="col-md-6 mb-4"><div class="card h-100 shadow"><div class="card-body">
+        <h5>Specialisation in Robotics, AI & IoT</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Presbyterian University of East Africa</h6>
+        <p class="text-muted">2014 - 2016</p>
+        <p>Robotics and AI, building automation solutions on Raspberry Pi and Arduino.</p>
+      </div></div></div>
+    </div>
+  </div>
+</section>
 
-          <!-- CanoalSystems -->
-          <div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Tech Lead</h5>
-                <h6 class="card-subtitle mb-2 text-muted">
-                  CanoalSystems
-                  <span class="badge bg-success ms-2">Current</span>
-                </h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Jun 2019 - Present
-                </p>
-                <ul>
-                  <li>Lead full-cycle cross-platform software development</li>
-                  <li>Mentor developers in client-specific solutions</li>
-                  <li>Oversee cloud architecture and DevOps practices</li>
-                  <li class="text-primary">
-                    Technologies: JavaScript, Python, AWS, Docker
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
+<section id="contact" class="section-padding" style="background: #6e898f">
+  <div class="container">
+    <h2 class="mb-2 text-center" style="color: #e7cdab">Let's talk about a role</h2>
+    <p class="text-center mb-5" style="color:#e7cdab">Tell me about the team, the problem and the level. I reply within 24 hours.</p>
+    <div class="row justify-content-center"><div class="col-lg-8">
+      <div class="card shadow border-0" style="background: #e7cdab"><div class="card-body p-5">
+        <form id="contactForm" action="https://formspree.io/f/manqzdkg" method="POST">
+          <div class="mb-4"><label for="name" class="form-label">Your name</label>
+            <input type="text" class="form-control rounded-pill" id="name" name="name" required /></div>
+          <div class="mb-4"><label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control rounded-pill" id="email" name="email" required /></div>
+          <div class="mb-4"><label for="message" class="form-label">Company, role and message</label>
+            <textarea class="form-control" id="message" name="message" rows="4" required></textarea></div>
+          <div class="d-grid"><button type="submit" class="btn btn-primary btn-lg rounded-pill">
+            <span class="submit-text">Send message</span>
+            <div class="spinner-border spinner-border-sm d-none" role="status"><span class="visually-hidden">Loading...</span></div>
+          </button></div>
+          <div class="alert alert-success mt-4 d-none" id="successAlert">Message sent. I'll reply within 24 hours.</div>
+          <div class="alert alert-danger mt-4 d-none" id="errorAlert">Message not sent. Try again or email clayne.co25@gmail.com.</div>
+        </form>
+      </div></div>
+    </div></div>
+  </div>
+</section>
 
-          <!-- Healthier Kenya -->
-          <div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Senior Software Engineer</h5>
-                <h6 class="card-subtitle mb-2 text-muted">Healthier Kenya</h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Sep 2020 - Dec 2022
-                </p>
-                <ul>
-                  <li>
-                    Developed insurance reporting solutions with Google Cloud
-                  </li>
-                  <li>Implemented data integrity optimization systems</li>
-                  <li class="text-primary">
-                    Technologies: .NET/C#, Python, SQL, Node.js
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
+<footer class="bg-dark-clayne text-white py-5">
+  <div class="container text-center">
+    <div class="social-links mb-4">
+      <a href="https://www.linkedin.com/in/clayne-okallo-09234a96" class="btn btn-outline-light btn-lg rounded-circle mx-2" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/okallo" class="btn btn-outline-light btn-lg rounded-circle mx-2" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:clayne.co25@gmail.com" class="btn btn-outline-light btn-lg rounded-circle mx-2" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p class="mb-0">&copy; <span id="yr">2026</span> Clayne Okallo. Nairobi, Kenya.</p>
+  </div>
+</footer>
 
-          <!-- Medbook Kenya -->
-          <div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Senior Software Developer</h5>
-                <h6 class="card-subtitle mb-2 text-muted">
-                  Medbook Kenya Limited
-                </h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Jun 2020 - Sep 2020
-                </p>
-                <ul>
-                  <li>
-                    Developed Dotnet H.M.S system and managed team workflows
-                  </li>
-                  <li>Ensured 24/7 technical support for released modules</li>
-                  <li class="text-primary">
-                    Technologies: .NET/C#, SQL Server
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <!-- Uzima Health -->
-          <div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Senior Software Engineer</h5>
-                <h6 class="card-subtitle mb-2 text-muted">Uzima Health</h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Jun 2018 - May 2020
-                </p>
-                <ul>
-                  <li>Developed Hospital Information Systems in MEVN stack</li>
-                  <li>Optimized tech solutions for medical ecosystem</li>
-                  <li class="text-primary">
-                    Technologies: MongoDB, Express.js, Vue.js, Node.js
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <!-- CanoalSystems -->
-          <div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Senior Software Engineer</h5>
-                <h6 class="card-subtitle mb-2 text-muted">CanoalSystems</h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Aug 2016 - Mar 2019
-                </p>
-                <ul>
-                  <li>Led international developer teams on various projects</li>
-                  <li>Owned product development lifecycle</li>
-                  <li class="text-primary">
-                    Technologies: JavaScript, Python, Docker
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <!-- National Council -->
-          <!--<div class="col">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">IT Support Technician</h5>
-                <h6 class="card-subtitle mb-2 text-muted">
-                  National Council for Population and Development
-                </h6>
-                <p class="text-muted small mb-3">
-                  <i class="fas fa-calendar-alt me-2"></i>Nov 2014 - May 2015
-                </p>
-                <ul>
-                  <li>Managed network security and user access control</li>
-                  <li>Maintained organization's software infrastructure</li>
-                </ul>
-              </div>
-            </div>
-          </div>-->
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section-padding" style="background: #e7cdab94">
-      <div class="container">
-        <h2 class="mb-5 text-center">Technical Expertise</h2>
-
-        <!-- AI/ML and Web Evolution -->
-        <div class="row">
-          <div class="col-md-6 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">AI/ML Development</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-purple skill-badge">TensorFlow</span>
-                  <span class="badge bg-purple skill-badge">PyTorch</span>
-                  <span class="badge bg-purple skill-badge"
-                    >Computer Vision</span
-                  >
-                  <span class="badge bg-purple skill-badge">NLP</span>
-                </div>
-                <p class="mt-2 small text-muted">
-                  Built ML pipelines handling 50k+ monthly interactions.
-                  Developed predictive maintenance systems and NLP chatbots for
-                  healthcare platforms.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Web Evolution</h5>
-                <div class="d-flex flex-wrap mb-2">
-                  <span class="badge bg-web1 skill-badge">Web 1.0</span>
-                  <span class="badge bg-web2 skill-badge">Web 2.0</span>
-                  <span class="badge bg-web3 skill-badge">Web 3.0</span>
-                </div>
-                <p class="small text-muted">
-                  <strong>Web 1.0:</strong> Enterprise CMS with .NET<br />
-                  <strong>Web 2.0:</strong> MEAN stack health platforms<br />
-                  <strong>Web 3.0:</strong> Blockchain medical records
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- DevOps & Cloud -->
-        <div class="row mb-4">
-          <div class="col-md-4 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">DevOps & CI/CD</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-devops skill-badge">Jenkins</span>
-                  <span class="badge bg-devops skill-badge">ArgoCD</span>
-                  <span class="badge bg-devops skill-badge">Docker</span>
-                  <span class="badge bg-devops skill-badge">Kubernetes</span>
-                </div>
-                <p class="small text-muted mt-2">
-                  Automated 50+ daily deployments. Managed production clusters
-                  with Helm, reduced deployment times by 40%.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Cloud Infrastructure</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-cloud skill-badge">AWS</span>
-                  <span class="badge bg-cloud skill-badge">GCP</span>
-                  <span class="badge bg-cloud skill-badge">Terraform</span>
-                  <span class="badge bg-cloud skill-badge">Ansible</span>
-                </div>
-                <p class="small text-muted mt-2">
-                  Serverless architectures handling 1M+ requests. Managed
-                  multi-cloud environments with IaC.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Project Leadership</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-pm skill-badge">Scrum</span>
-                  <span class="badge bg-pm skill-badge">Jira</span>
-                  <span class="badge bg-pm skill-badge">SAFe</span>
-                  <span class="badge bg-pm skill-badge">Confluence</span>
-                </div>
-                <p class="small text-muted mt-2">
-                  95% sprint completion rate. Managed 50+ projects with
-                  distributed teams.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Technical Stack -->
-        <div class="row">
-          <div class="col-md-3 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Core Languages</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-primary skill-badge">Python</span>
-                  <span class="badge bg-primary skill-badge">JavaScript</span>
-                  <span class="badge bg-primary skill-badge">C#</span>
-                  <span class="badge bg-primary skill-badge">SQL</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-3 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Frameworks</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-success skill-badge">.NET</span>
-                  <span class="badge bg-success skill-badge">Node.js</span>
-                  <span class="badge bg-success skill-badge">Vue.js</span>
-                  <span class="badge bg-success skill-badge">Express</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-3 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">IoT & Automation</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-warning skill-badge">Raspberry Pi</span>
-                  <span class="badge bg-warning skill-badge">Arduino</span>
-                  <span class="badge bg-warning skill-badge">RPA</span>
-                  <span class="badge bg-warning skill-badge">MQTT</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-3 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5 class="card-title">Architecture</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge bg-info skill-badge">Microservices</span>
-                  <span class="badge bg-info skill-badge">REST API</span>
-                  <span class="badge bg-info skill-badge">Event-Driven</span>
-                  <span class="badge bg-info skill-badge">Serverless</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section-padding bg-light education-section">
-      <div class="container">
-        <h2 class="mb-5 text-center">Education</h2>
-        <div class="row">
-          <div class="col-md-6 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5>BSc. Computer Science</h5>
-                <h6 class="card-subtitle mb-2 text-muted">
-                  Kenyatta University
-                </h6>
-                <p class="text-muted">2011 - 2015</p>
-                <p>
-                  Studied core principles of Computer Science, including
-                  algorithms, data structures, software development, and system
-                  architecture.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 mb-4">
-            <div class="card h-100 shadow">
-              <div class="card-body">
-                <h5>Specialization in Robotics AI & IoT</h5>
-                <h6 class="card-subtitle mb-2 text-muted">
-                  Presbyterian University of East Africa
-                </h6>
-                <p class="text-muted">2014 - 2016</p>
-                <p>
-                  Focused on Robotics and Artificial Intelligence, developing
-                  automation solutions using Raspberry Pi and Arduino for
-                  real-world applications.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section-padding" style="background: #6e898f">
-      <div class="container">
-        <h2 class="mb-5 text-center" style="color: #e7cdab">Get in Touch</h2>
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <div class="card shadow border-0" style="background: #e7cdab">
-              <div class="card-body p-5">
-                <form
-                  id="contactForm"
-                  action="https://formspree.io/f/manqzdkg"
-                  method="POST"
-                >
-                  <div class="mb-4">
-                    <label for="name" class="form-label">Your Name</label>
-                    <input
-                      type="text"
-                      class="form-control rounded-pill"
-                      id="name"
-                      name="name"
-                      placeholder="John Doe"
-                      required
-                    />
-                  </div>
-
-                  <div class="mb-4">
-                    <label for="email" class="form-label">Email Address</label>
-                    <input
-                      type="email"
-                      class="form-control rounded-pill"
-                      id="email"
-                      name="email"
-                      placeholder="name@example.com"
-                      required
-                    />
-                  </div>
-
-                  <div class="mb-4">
-                    <label for="message" class="form-label">Your Message</label>
-                    <textarea
-                      class="form-control"
-                      id="message"
-                      name="message"
-                      rows="4"
-                      placeholder="Hello Clayne..."
-                      required
-                    ></textarea>
-                  </div>
-
-                  <div class="d-grid">
-                    <button
-                      type="submit"
-                      class="btn btn-primary btn-lg rounded-pill"
-                    >
-                      <span class="submit-text">Send Message</span>
-                      <div
-                        class="spinner-border spinner-border-sm d-none"
-                        role="status"
-                      >
-                        <span class="visually-hidden">Loading...</span>
-                      </div>
-                    </button>
-                  </div>
-
-                  <div
-                    class="alert alert-success mt-4 d-none"
-                    id="successAlert"
-                  >
-                    Message sent successfully! I'll respond within 24 hours.
-                  </div>
-
-                  <div class="alert alert-danger mt-4 d-none" id="errorAlert">
-                    Error sending message. Please try again or email directly at
-                    clayne.co25@gmail.com
-                  </div>
-                </form>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark-clayne text-white py-5">
-      <div class="container text-center">
-        <div class="social-links mb-4">
-          <a
-            href="https://www.linkedin.com/in/clayne-okallo-09234a96"
-            class="btn btn-outline-light btn-lg rounded-circle mx-2"
-            target="_blank"
-          >
-            <i class="fab fa-linkedin"></i>
-          </a>
-          <a
-            href="https://github.com/okallo"
-            class="btn btn-outline-light btn-lg rounded-circle mx-2"
-            target="_blank"
-          >
-            <i class="fab fa-github"></i>
-          </a>
-          <a
-            href="mailto:clayne.co25@gmail.com"
-            class="btn btn-outline-light btn-lg rounded-circle mx-2"
-          >
-            <i class="fas fa-envelope"></i>
-          </a>
-        </div>
-        <p class="mb-0">&copy; 2013 Clayne Okallo. All rights reserved.</p>
-        <p class="mt-2">Nairobi, Kenya</p>
-      </div>
-    </footer>
-
-    <!-- Bootstrap JS -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
-      async
-      defer
-    ></script>
-
-    <!-- Optimized Scripts -->
-    <script>
-      // Smooth scroll polyfill
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener("click", function (e) {
-          e.preventDefault();
-          document.querySelector(this.getAttribute("href")).scrollIntoView({
-            behavior: "smooth",
-          });
-        });
-      });
-
-      // Intersection Observer for lazy loading
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const img = entry.target;
-            img.src = img.dataset.src;
-            observer.unobserve(img);
-          }
-        });
-      });
-
-      document.querySelectorAll("img[data-src]").forEach((img) => {
-        observer.observe(img);
-      });
-    </script>
-    <!-- Separate JS file for main functionality -->
-    <script src="main.min.js" defer></script>
-  </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="main.min.js" defer></script>
+</body>
 </html>
